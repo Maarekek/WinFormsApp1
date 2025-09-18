@@ -9,7 +9,7 @@ namespace WinFormsApp1
 
         private void vaihdaLB_Click(object sender, EventArgs e)
         {
-            otsikkoLB.Text = "Heippa maailma!";
+            otsikkoLB.Text = "Heippa Zarema!";
         }
     }
 }
